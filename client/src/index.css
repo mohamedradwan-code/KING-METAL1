@@ -137,9 +137,9 @@
   }
   
   .door-glow {
-    background: radial-gradient(60% 50% at 50% 50%, rgba(212, 175, 55, 0.6), rgba(255, 215, 0, 0.3) 40%, transparent 70%);
-    filter: blur(25px);
-    animation: doorGlowPulse 2s ease-in-out infinite alternate;
+    background: radial-gradient(70% 60% at 50% 50%, rgba(212, 175, 55, 0.4), rgba(255, 215, 0, 0.2) 50%, transparent 80%);
+    filter: blur(20px);
+    animation: doorGlowPulse 3s ease-in-out infinite alternate;
   }
   
   /* Iron Door Specific Styles */
